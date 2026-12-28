@@ -20,7 +20,7 @@ const Chatbot = () => {
   // Gemini API Configuration
   const MODEL_NAME = 'gemini-2.5-flash-preview-09-2025';
   const API_BASE = 'https://generativelanguage.googleapis.com/v1beta/models/';
-  const API_KEY = import.meta.env.VITE_GEMINI_API_KEY || "AIzaSyDHg6bQPx4H0yCplFA3aWAXukbMVSfLe44";
+  const API_KEY = import.meta.env.VITE_GEMINI_API_KEY || "Your Gemni AI API KEY";
   const SYSTEM_PROMPT = "You are a highly responsible, knowledgeable, and helpful AI chatbot for TasteTrail food delivery platform. Your primary goal is to provide accurate, informative, and complete answers to every question the user asks. Always maintain a professional and friendly tone. Help users with food orders, delivery questions, restaurant information, and any other queries related to the food delivery service.";
 
   // Load chat history from sessionStorage
